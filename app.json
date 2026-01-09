@@ -1,0 +1,29 @@
+{
+  "id": "95be7805-57e4-44a4-89f7-838f8df112dc",
+  "name": "AgentPlayground",
+  "publisher": "MS Concierge",
+  "version": "1.0.0.0",
+  "brief": "Agent Playground for MS Concierge",
+  "description": "An application to experiment with AI agents within MS Concierge.",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "2.0.0.0",
+  "application": "27.2.0.0",
+  "idRanges": [
+    {
+      "from": 80500,
+      "to": 80600
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "16.0",
+  "features": [
+      "TranslationFile",
+      "NoImplicitWith",
+      "NoPromotedActionProperties"
+  ]
+}
